@@ -1,0 +1,86 @@
+-------------------------------------------------------------------------------------------
+------------------------------------------Log File-----------------------------------------
+------------------------------------------Phase 1------------------------------------------
+-------------------------------------------------------------------------------------------
+Task 1: Create your GitHub repository
+What I did: Opened GitHub.com (account already logged in), clicked "+" then "Create Repository", changed some settings and clicked create.
+Settings: repo name -> bscs26052_ICT_project, REAME FILE -> ON.
+Problems and fixes: No Error Occur.
+Result: A new repo was created on my profile
+-------------------------------------------------------------------------------------------
+Task 2: Create a text file for your API keys
+What I did: In File Explorer in my project folder I created a txt file to store my API keys.
+Settings: filename -> api_keys.txt
+Problems and fixes: None
+Result: New txt file was added to my folder.
+-------------------------------------------------------------------------------------------
+Task 3: Create a Groq account and get an API key
+What I did: Opened console.groq.com, signed up to my google account, selected API Keys from left menu, clicked Create API Key and named it after my name and submitted. Finally, I copied the generated key and saved it to the api_key.txt file in front of GROQ_API_KEY.
+Settings: Default
+Problems and fixes: None
+Result: Got the API Key for GROQ to be used.
+-------------------------------------------------------------------------------------------
+Task 4: Create a Pinecone account and get an API key
+What I did: Opened app.pinecone.io, signed up to my google account, selected API Keys on the left, named it after my name and hit generate. Finally, I copied the generated key and saved it to the api_key.txt file in front of PINECONE_API_KEY.
+Settings: Default
+Problems and fixes: None
+Result: Got the API Key for PPINECONE to be used.
+-------------------------------------------------------------------------------------------
+Task 5: Create a Cloudflare account and get your Account ID and API token
+What I did: Opened dash.cloudflare.com, signed up to my google account & verified using email. Then, in the dashboard, I selected Workers AI under AI dropdown menu, selected Use REST API then Create API Token and finally copy API Token after it generated successfully. On the same page, I also copied Account ID under Get Account ID. Then, I saved the copied token & ID to the api_key.txt file in front of CLOUDFLARE_API_TOKEN & CLOUDFLARE_ACCOUNT_ID respectively. Finally, I went back to Workers AI section and selected the model: @cf/baai/bge-large-en-v1.5 (Vector size: 1024) and remembered for later.
+Settings: Default
+Problems and fixes: None
+Result: Got the API TOKEN & Account for CLOUDFLARE to be used + a model in mind.
+-------------------------------------------------------------------------------------------
+Task 6: Open the notebook and set up the connections
+What I did: Uploaded the downloaded collab notebook from gcr to collab and saved a cpy in drive renamed it and replaced all the placeholders to the api keys
+Settings: filename-> bscs26052_ICT_Lab13.ipynb, in section 2 create_index(name="bscs26052-chunk500"), index = pc.Index{"bscs26052-chunk500")
+Problems and fixes: None
+Result: partially ready to run .ipynb file
+-------------------------------------------------------------------------------------------
+Task 7: Pass the PDF and create embeddings
+What I did: Uploaded the provided PDF, extracted its text, split it into chunks and uploaded the chunks to Pinecone. (ran first 3 sections)
+Settings: chunk_size=500, chunk_overlap=50, index = 1234-chunk500
+Problems and fixes: None
+Result: 1253 chunks created and stored successfully.
+-------------------------------------------------------------------------------------------
+Task 8: Write your own system prompt
+What I did: Replaced placeholder text in section 4 with my own custom system prompt
+Settings: messeges = [{... "content": (""" You are an PDF Analyser and your job is to read the given pdf and answer questions from that pdf. If you don't know the answer, just say that you don't know, don't try to make up an answer. Read each chunk of the pdf provided and answer accordingly. If the question is not related to the pdf, politely inform them that you don't know the answer about that topic and don't try to make up an answer. The answer should be consise and to the point. Your asnwer should be 3-4 lines long and use bullet points if needed. """)}]
+Problems and fixes: None
+Result: Code ready to be tested properly.
+-------------------------------------------------------------------------------------------
+Task 9: Create three indexes with different chunk settings
+What I did: Changed code and made 2 new chunks into Pinnecone 
+Settings: chunk_size=200, chunk_overlap=20, index = 3288-chunk200 & chunk_size=1000, chunk_overlap=100, index = 638-chunk1000
+Problems and fixes: CLOUDFLARE free limit reached. Had to make new account to continue with other tests.
+Result: All chunks ready to be tested.
+-------------------------------------------------------------------------------------------
+Task 10: Test all three indexes with the same question
+What I did: Added new code block right above section 4 to declare index for each chunk per test and gave the model same question in each test. Stored the chunk, overlap size, no. of chunks and the user prompt & output from the model in a report file and evaluated the best chunk and overlap size.
+Settings: index = pc.Index("bscs26052-chunk200") then -chunk500 and finally chunk1000
+Problems and fixes: None
+Result: All chunks tested and output evaluated for each chunk.
+-------------------------------------------------------------------------------------------
+Task 11: Clean your notebook before sharing
+What I did: Removed all the API Keys and replaced them with placeholder text and finally downloaded the .ipynb file from collab and saved it to my project folder.
+Settings: Default
+Problems and fixes: None
+Result: Downloaded the project file to be uploaded.
+-------------------------------------------------------------------------------------------
+Task 12: Keep a log file
+What I did: Created this log file and saved it to my project folder
+Settings: Default
+Problems and fixes: None
+Result: Log file created.
+-------------------------------------------------------------------------------------------
+Task 13: Push your work to Github
+What I did: Pushed .ipynb, report and this log file to Project repo on Github.
+Settings: Default
+Problems and fixes: None
+Result: All files uploaded to GitHub repo.
+-------------------------------------------------------------------------------------------
+ 
+
+
+
