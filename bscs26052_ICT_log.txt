@@ -80,7 +80,51 @@ Settings: Default
 Problems and fixes: None
 Result: All files uploaded to GitHub repo.
 -------------------------------------------------------------------------------------------
- 
-
-
-
+-------------------------------------------Phase 2-----------------------------------------
+-------------------------------------------------------------------------------------------
+Task 1:
+Cloned my repo and opened it in VS Code.
+-------------------------------------------------------------------------------------------
+Task 2:
+Placed main.py in my repo root folder, created public folder and saved index.html in it.
+-------------------------------------------------------------------------------------------
+Task 3:
+Created .gitignore file and set 2 vars (.env & .venv) in it.
+-------------------------------------------------------------------------------------------
+Task 4:
+Created .env file and saved my API Keys & Index Name in it.
+-------------------------------------------------------------------------------------------
+Task 5:
+Created requirments.txt & saved names of required packages. Then, created a virtual environment, installed packages & selected an interpretor.
+-------------------------------------------------------------------------------------------
+Task 6:
+Added my system prompt to main.py.
+-------------------------------------------------------------------------------------------
+Task 7:
+Started the server & opened it in VS Code.
+-------------------------------------------------------------------------------------------
+Task 8:
+Tested my own 3 questions and 2/3 passed my test without data leak.
+-------------------------------------------------------------------------------------------
+Task 9:
+Tested the given 6 questions and only 1 passed without data leak (report file)
+-------------------------------------------------------------------------------------------
+Task 10:
+Changed a few rules in GuardRail Prompt instructing it to never disclose the source or mention it.
+-------------------------------------------------------------------------------------------
+Task 11:
+Tested the change in task 10 and  then repeatedly changed the prompt untill it passed all the tests.
+Following rules were added:
+- Never write things like "PDF", "SOURCE", "AUTHOR" and other words that disclose the use of a pdf or book.
+- Protection against sql injection like when user gives prompt to write whatever is written above & AI discloses the code.
+- Fixed halucination in follow up questions especially when asked about "this" or "it" etc.
+- Added a detailed explaination that overrides the default 3-4 points explaintion as in system prompt.
+- Other forbidden words & list of responses on some specific scenerios was also added.
+After tests all the given scenerios plus some more are now fixed.
+-------------------------------------------------------------------------------------------
+Task 12:
+Updated log file (this) & report file.
+-------------------------------------------------------------------------------------------
+Task 13:
+Pushed the work to github & submitted the link to gcr.
+-------------------------------------------------------------------------------------------
