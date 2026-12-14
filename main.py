@@ -139,4 +139,5 @@ def chat(request: ChatRequest):
 # ---------------------------------------------------------------
 # 6. Serve the frontend static files from public/ at http://127.0.0.1:8000
 # ---------------------------------------------------------------
-app.mount("/", StaticFiles(directory="public", html=True), name="public")
+if os.path.isdir("public"):
+    app.mount("/", StaticFiles(directory="public", html=True), name="public")
