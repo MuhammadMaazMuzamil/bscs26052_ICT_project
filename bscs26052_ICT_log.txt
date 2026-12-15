@@ -128,3 +128,11 @@ Updated log file (this) & report file.
 Task 13:
 Pushed the work to github & submitted the link to gcr.
 -------------------------------------------------------------------------------------------
+-------------------------------------------Phase 3-----------------------------------------
+-------------------------------------------------------------------------------------------
+    Asked antigravity to style my chatbot according to my preferences (like grey with blue
+neon glow, minimalistic theme). After that I asked it to add some functions like chat
+history, 4 initial premade questions, copy option and clear history. Initially, an error for
+linking occurred (static-file) so a little change in main.py was made to fix this issue since
+js & css were not working. Finally when deploying on vercel, last line of main.py was also
+problematic so that was also changed as well (enclosed in an if condition).
